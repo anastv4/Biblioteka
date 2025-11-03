@@ -1,4 +1,4 @@
 public class Biblioteka {
-    String czytelnicy;
-    String ksiazki;
+    protected String czytelnicy;
+    protected String ksiazki;
 }
